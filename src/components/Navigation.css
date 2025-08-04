@@ -1,0 +1,428 @@
+.navigation-overlay {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  height: 100vh;
+  background: #0E0E0E;
+  z-index: 999;
+  animation: slideInRight 0.3s ease-out;
+}
+
+/* Close button */
+.close-button-container {
+  position: absolute;
+  left: 17px;
+  top: 14px;
+  z-index: 1000;
+}
+
+.close-button-bg {
+  width: 80px;
+  height: 80px;
+  background: #1724F4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+/* CTA Button */
+.nav-cta-button {
+  width: 119px;
+  height: 44px;
+  border-radius: 106.167px;
+  background: #FABC31;
+  box-shadow: 7px 8.167px 11.667px #3641F5;
+  position: absolute;
+  left: 285px;
+  top: 32px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.nav-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 9px 10px 15px #3641F5;
+}
+
+.nav-cta-content {
+  display: flex;
+  width: 273px;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  left: -77px;
+  top: 13px;
+  height: 17px;
+}
+
+.nav-cta-text {
+  width: 72.333px;
+  flex-shrink: 0;
+  color: #1824F4;
+  font-family: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 11.667px;
+  font-weight: 700;
+  line-height: 145%;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.nav-cta-icon {
+  width: 23px;
+  height: 43px;
+  flex-shrink: 0;
+  aspect-ratio: 23.43/43.17;
+  position: absolute;
+  left: 79px;
+  top: 1px;
+}
+
+/* Main navigation */
+.main-navigation {
+  position: absolute;
+  left: 51px;
+  top: 154px;
+  width: 316px;
+  height: 382px;
+}
+
+.nav-link {
+  color: #FFF;
+  font-family: 'AppleMyungjo', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #FABC31;
+  transform: translateX(10px);
+}
+
+.nav-link:focus {
+  outline: 2px solid #FABC31;
+  outline-offset: 4px;
+}
+
+/* Presskit link */
+.presskit-link {
+  color: #FFF;
+  font-family: 'AppleMyungjo', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: normal;
+  position: absolute;
+  left: 52px;
+  top: 549px;
+  width: 98px;
+  height: 24px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.presskit-link:hover {
+  color: #FABC31;
+}
+
+/* Only Pato logo */
+.nav-logo {
+  position: absolute;
+  left: 67px;
+  top: 558px;
+  width: 179px;
+  height: 70px;
+  transform: rotate(-20deg);
+}
+
+.nav-logo-bg {
+  width: 179px;
+  height: 70px;
+  background: #FFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-logo-image {
+  width: 136px;
+  height: 45px;
+  aspect-ratio: 135.66/44.56;
+  transform: rotate(-20deg);
+}
+
+/* Social media icons */
+.social-icons {
+  position: absolute;
+  left: 84px;
+  top: 656px;
+  width: 104px;
+  height: 45px;
+  display: flex;
+  gap: 59px;
+}
+
+.instagram-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.tiktok-icon {
+  width: 17px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.social-icon {
+  width: 100%;
+  height: 100%;
+}
+
+/* Language section */
+.language-section {
+  position: absolute;
+  right: 295px;
+  bottom: 90px;
+  width: 55px;
+  height: 25px;
+}
+
+.language-selector {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lang-text {
+  width: 45px;
+  height: 18px;
+  color: #FFF;
+  font-family: 'AppleMyungjo', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: normal;
+  position: absolute;
+  left: 300px;
+  top: 736px;
+}
+
+.lang-border {
+  width: 55px;
+  height: 25px;
+  stroke: #FFF;
+  stroke-width: 1px;
+  border: 1px solid #FFF;
+  border-radius: 12.5px;
+  position: absolute;
+  left: 295px;
+  top: 732px;
+}
+
+.lang-arrow {
+  width: 31px;
+  height: 27px;
+  transform: rotate(-45deg);
+  flex-shrink: 0;
+  position: absolute;
+  left: 364px;
+  top: 721px;
+}
+
+/* Legal section */
+.legal-section {
+  position: absolute;
+  left: 124px;
+  bottom: 75px;
+}
+
+.legal-label {
+  color: #FFF;
+  font-family: 'AppleMyungjo', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: normal;
+  width: 149px;
+  height: 18px;
+}
+
+/* Language popup */
+.language-popup {
+  position: absolute;
+  left: 124px;
+  top: 614px;
+  width: 156px;
+  height: 116px;
+  border-radius: 10px;
+  background: #FFF;
+  padding: 7px;
+  z-index: 1001;
+}
+
+.language-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+}
+
+.language-option {
+  color: #1824F4;
+  font-family: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 145%;
+  text-transform: uppercase;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  height: auto;
+  width: auto;
+}
+
+.language-option:hover {
+  color: #FABC31;
+}
+
+/* Legal popup */
+.legal-popup {
+  position: absolute;
+  top: -120px;
+  left: 0;
+  background: #FFF;
+  border-radius: 10px;
+  padding: 10px;
+  min-width: 200px;
+  z-index: 1001;
+}
+
+.legal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.legal-title {
+  color: #1824F4;
+  font-family: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 145%;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.legal-title:hover {
+  color: #FABC31;
+}
+
+/* Animation for navigation entry */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(-50%);
+    opacity: 1;
+  }
+}
+
+/* Focus states for accessibility */
+.close-button:focus {
+  outline: 2px solid #FABC31;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.nav-cta-button:focus {
+  outline: 2px solid #FABC31;
+  outline-offset: 2px;
+}
+
+.presskit-link:focus {
+  outline: 2px solid #FABC31;
+  outline-offset: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 430px) {
+  .navigation-overlay {
+    width: 100vw;
+    left: 0;
+    transform: none;
+  }
+  
+  .nav-cta-button {
+    right: 20px;
+    left: auto;
+  }
+  
+  .main-navigation {
+    left: 40px;
+  }
+  
+  .nav-logo {
+    left: 50px;
+  }
+  
+  .social-icons {
+    left: 70px;
+  }
+}
+
+/* Ensure overlay captures all clicks */
+.navigation-overlay::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: transparent;
+  z-index: -1;
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.3s ease;
+}
+
+/* Prevent body scroll when navigation is open */
+body.nav-open {
+  overflow: hidden;
+}

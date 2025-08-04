@@ -1,0 +1,271 @@
+.work-here-modal {
+  width: 100%;
+  max-width: 402px;
+  height: auto;
+  max-height: 90vh;
+  background: #FFF;
+  border-radius: 12px;
+  box-shadow: 20px 24px 44px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease-out;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.close-btn-bg {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #1724F4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-icon {
+  width: 38px;
+  height: 38px;
+}
+
+.work-modal-header {
+  position: relative;
+  width: 100%;
+  height: 269px;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+}
+
+.work-header-image {
+  width: 100%;
+  height: 224px;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 4px 13px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+  position: absolute;
+  top: 45px;
+}
+
+.work-modal-content {
+  padding: 20px;
+  position: relative;
+}
+
+.work-modal-title {
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 58px;
+  margin: 0 0 10px;
+}
+
+.work-modal-description {
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 12px;
+  margin-bottom: 30px;
+}
+
+.work-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-section {
+  background: rgba(217, 217, 217, 0.6);
+  border-radius: 12px;
+  padding: 14px 9px;
+}
+
+.section-title {
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 9px;
+  margin: 0 0 20px 9px;
+}
+
+.form-row {
+  margin-bottom: 4px;
+}
+
+.form-input {
+  width: 100%;
+  height: 22px;
+  border: none;
+  border-radius: 4px;
+  background: #FFF;
+  padding: 0 12px;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 25px;
+  color: #000;
+  box-sizing: border-box;
+}
+
+.question-group {
+  margin: 0;
+}
+
+.question-label {
+  display: block;
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 15px;
+  margin-bottom: 25px;
+}
+
+.form-textarea {
+  width: 100%;
+  height: 39px;
+  border: none;
+  border-radius: 4px;
+  background: #FFF;
+  padding: 8px 12px;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 18px;
+  color: #000;
+  resize: vertical;
+  min-height: 39px;
+  box-sizing: border-box;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: #000;
+  opacity: 1;
+}
+
+.work-submit-button {
+  width: 100%;
+  height: 70px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.11);
+  background: #FFAF1A;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #FFF;
+}
+
+.work-submit-button:hover {
+  background: #e59900;
+  transform: translateY(-2px);
+}
+
+.submit-icon {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 430px) {
+  .work-here-modal {
+    margin: 10px;
+    max-width: calc(100vw - 20px);
+  }
+  
+  .work-modal-content {
+    padding: 15px;
+  }
+  
+  .work-modal-title {
+    font-size: 20px;
+    line-height: 48px;
+  }
+  
+  .form-section {
+    padding: 12px 8px;
+  }
+  
+  .section-title {
+    font-size: 14px;
+  }
+  
+  .question-label {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+}
+
+/* Focus states for accessibility */
+.modal-close-button:focus {
+  outline: 2px solid #FDC150;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: 2px solid #1824F4;
+  outline-offset: 2px;
+}
+
+.work-submit-button:focus {
+  outline: 2px solid #1824F4;
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling for modal */
+.work-here-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.work-here-modal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.work-here-modal::-webkit-scrollbar-thumb {
+  background: #FC8A06;
+  border-radius: 3px;
+}
+
+.work-here-modal::-webkit-scrollbar-thumb:hover {
+  background: #e67e00;
+}
+
+/* Animation keyframes */
+@keyframes slideIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

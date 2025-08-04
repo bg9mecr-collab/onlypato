@@ -1,0 +1,273 @@
+.duck-club-modal {
+  width: 100%;
+  max-width: 408px;
+  height: auto;
+  max-height: 90vh;
+  background: #FFF;
+  border-radius: 12px;
+  box-shadow: 20px 24px 44px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+}
+
+.close-btn-bg {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #1724F4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-icon {
+  width: 38px;
+  height: 38px;
+}
+
+.modal-header {
+  position: relative;
+  width: 100%;
+  height: 316px;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+}
+
+.modal-header-image {
+  width: 100%;
+  height: 221px;
+  border-radius: 30.306px;
+  box-shadow: 0 4.041px 13.133px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+  position: absolute;
+  top: 95px;
+}
+
+.modal-product-image {
+  width: 124px;
+  height: 151px;
+  transform: rotate(-0.357deg);
+  aspect-ratio: 123.73/150.68;
+  box-shadow: 7.299px 3.649px 3.649px rgba(0, 0, 0, 0.25);
+  position: absolute;
+  left: 30px;
+  top: 106px;
+  z-index: 2;
+}
+
+.modal-title {
+  display: flex;
+  width: 269px;
+  height: 55px;
+  flex-direction: column;
+  justify-content: center;
+  color: #000;
+  text-align: center;
+  text-shadow: 2px 1px 0 rgba(0, 0, 0, 0.55);
+  font-family: 'AppleMyungjo', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 46.71px;
+  font-weight: 400;
+  line-height: 25px;
+  position: absolute;
+  right: 0;
+  top: 240px;
+  margin: 0;
+}
+
+.modal-content {
+  padding: 30px 26px 40px;
+}
+
+.modal-content-title {
+  width: 295px;
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 58px;
+  margin: 0 0 20px;
+}
+
+.modal-description {
+  width: 357px;
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 14px;
+  margin-bottom: 30px;
+}
+
+.modal-description p {
+  margin-bottom: 10px;
+}
+
+.modal-cta {
+  display: flex;
+  width: 271px;
+  height: 30px;
+  flex-direction: column;
+  justify-content: center;
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 12px;
+  margin-bottom: 30px;
+}
+
+.duck-club-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-section {
+  background: rgba(217, 217, 217, 0.6);
+  border-radius: 12px;
+  padding: 14px 9px;
+}
+
+.form-group {
+  margin: 0;
+}
+
+.form-label {
+  display: block;
+  color: #03081F;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 15px;
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 100%;
+  height: 39px;
+  border: none;
+  border-radius: 4px;
+  background: #FFF;
+  padding: 0 17px;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 18px;
+  color: #000;
+}
+
+.form-input::placeholder {
+  color: #000;
+  opacity: 1;
+}
+
+.submit-button {
+  width: 342px;
+  height: 70px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.11);
+  background: #FFAF1A;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: #FFF;
+}
+
+.submit-button:hover {
+  background: #e59900;
+  transform: translateY(-2px);
+}
+
+.submit-icon {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 430px) {
+  .duck-club-modal {
+    margin: 10px;
+    max-width: calc(100vw - 20px);
+  }
+  
+  .modal-content {
+    padding: 20px;
+  }
+  
+  .modal-content-title {
+    width: 100%;
+    font-size: 20px;
+    line-height: 48px;
+  }
+  
+  .modal-description {
+    width: 100%;
+  }
+  
+  .modal-cta {
+    width: 100%;
+  }
+  
+  .submit-button {
+    width: 100%;
+  }
+}
+
+/* Focus states for accessibility */
+.modal-close-button:focus {
+  outline: 2px solid #FDC150;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.form-input:focus {
+  outline: 2px solid #1824F4;
+  outline-offset: 2px;
+}
+
+.submit-button:focus {
+  outline: 2px solid #1824F4;
+  outline-offset: 2px;
+}
+
+/* Prevent background scroll when modal is open */
+body.modal-open {
+  overflow: hidden;
+}

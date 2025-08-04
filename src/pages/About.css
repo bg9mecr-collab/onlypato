@@ -1,0 +1,276 @@
+.about-page {
+  width: 100%;
+  background: #FFF;
+  position: relative;
+}
+
+.page-container {
+  width: 100%;
+  position: relative;
+  background: #FFF;
+  padding-bottom: 60px;
+}
+
+/* Header Section */
+.about-header {
+  padding: 40px 11px 40px;
+}
+
+.about-main-title {
+  color: #000;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 35px;
+  margin: 0 0 30px;
+  width: 297px;
+}
+
+.about-subtitle {
+  width: 383px;
+  color: #000;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 15px;
+  letter-spacing: -0.8px;
+}
+
+/* Philosophy Section */
+.philosophy-section {
+  padding: 40px 20px;
+  background: #FAFAFA;
+  margin: 40px 0;
+  border-radius: 12px;
+}
+
+.philosophy-content {
+  color: #000;
+  font-family: 'AppleMyungjo', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 35px;
+}
+
+.philosophy-content p {
+  margin-bottom: 20px;
+}
+
+.philosophy-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Origin Section */
+.origin-section {
+  padding: 60px 20px 40px;
+}
+
+.origin-title {
+  color: #000;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 35px;
+  margin: 0 0 30px;
+  width: 310px;
+}
+
+.origin-content {
+  margin-top: 20px;
+}
+
+.origin-intro {
+  color: #000;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 35px;
+  margin: 0;
+  width: 359px;
+}
+
+.origin-intro strong {
+  font-weight: 900;
+  color: #FC8A06;
+}
+
+/* Values Section */
+.values-section {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #F8F9FA 0%, #FFF 100%);
+  border-radius: 12px;
+  margin: 40px 20px;
+  text-align: center;
+}
+
+.values-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.values-subtitle {
+  color: #000;
+  text-align: center;
+  font-family: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 145%;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Duck Club CTA Section */
+.about-duck-club {
+  padding: 60px 20px 40px;
+  text-align: center;
+}
+
+.duck-club-question {
+  color: #000;
+  font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 35px;
+  margin-bottom: 30px;
+}
+
+.about-duck-btn {
+  display: inline-flex;
+  width: 124px;
+  padding: 11.972px 20.268px 13.028px 18.34px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 33.208px;
+  background: #FDC150;
+  box-shadow: 2.19px 2.554px 3.649px rgba(0, 0, 0, 0.25);
+  text-decoration: none;
+  font-family: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 145%;
+  text-transform: uppercase;
+  color: #1824F4;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.about-duck-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 6px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 430px) {
+  .about-header {
+    padding: 30px 16px;
+  }
+  
+  .about-main-title {
+    font-size: 35px;
+    line-height: 32px;
+    width: 100%;
+  }
+  
+  .about-subtitle {
+    width: 100%;
+    font-size: 15px;
+  }
+  
+  .philosophy-section {
+    margin: 30px 16px;
+    padding: 30px 16px;
+  }
+  
+  .origin-section {
+    padding: 40px 16px 30px;
+  }
+  
+  .origin-title {
+    font-size: 26px;
+    width: 100%;
+  }
+  
+  .origin-intro {
+    font-size: 18px;
+    width: 100%;
+  }
+  
+  .values-section {
+    margin: 30px 16px;
+    padding: 30px 16px;
+  }
+  
+  .about-duck-club {
+    padding: 40px 16px 30px;
+  }
+  
+  .duck-club-question {
+    font-size: 18px;
+  }
+}
+
+/* Animation for sections entering viewport */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.philosophy-section,
+.origin-section,
+.values-section,
+.about-duck-club {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.origin-section {
+  animation-delay: 0.1s;
+}
+
+.values-section {
+  animation-delay: 0.2s;
+}
+
+.about-duck-club {
+  animation-delay: 0.3s;
+}
+
+/* Focus states for accessibility */
+.about-duck-btn:focus {
+  outline: 2px solid #1824F4;
+  outline-offset: 2px;
+}
+
+/* Typography enhancements */
+.philosophy-content,
+.origin-intro {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Special styling for emphasized content */
+.philosophy-section {
+  border-left: 4px solid #FDC150;
+}
+
+.origin-section {
+  position: relative;
+}
+
+.origin-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 2px;
+  background: linear-gradient(90deg, #FDC150 0%, #FC8A06 100%);
+  border-radius: 1px;
+}
